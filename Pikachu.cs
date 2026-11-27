@@ -4,12 +4,14 @@ using System.Text;
 
 namespace Pikachu_oppgave
 {
-    internal class Pikachu
+    internal class Pokemon
     {
+        public string Name;
         public int Health;
         public int Level;
-        public Pikachu(int health, int level)
+        public Pokemon(string name, int health, int level)
         {
+            Name = name;
             Health = health;
             Level = level;
         }
